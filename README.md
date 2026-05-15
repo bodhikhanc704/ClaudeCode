@@ -6,7 +6,7 @@ Welcome to the ClaudeCode project! This is a sample project to learn how to open
 
 To get started with this project, clone the repository and follow the setup instructions below.
 
-### Instalation
+### Installation
 
 1. Clone the repository
 2. Install dependencies
@@ -18,6 +18,6 @@ To get started with this project, clone the repository and follow the setup inst
 - Feature two
 - Feature three
 
-## Contributin
+## Contributing
 
 We welcome contributions! Please feel free to submit a pull request.
